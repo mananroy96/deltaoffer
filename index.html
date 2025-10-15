@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DELTA Flight Reservation Desk | Exclusive Phone Deals</title>
+    <meta name="description"
+        content="Call our dedicated DELTA flight reservation desk for exclusive, phone-only deals. Get personalized assistance and enjoy hassle-free booking for your next trip.">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap');
+
+        :root {
+            --primary-color: #f7941d;
+            --secondary-color: #0d3d6b;
+            --dark-overlay: rgba(0, 0, 0, 0.5);
+            --text-light: #ffffff;
+            --text-dark: #333333;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- Header & Hero Section --- */
+        .hero {
+            background-image: url('/images/bg.jpeg');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            color: white;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero .agent-image {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .hero .status {
+            font-size: 0.9rem;
+            font-weight: 700;
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 5px 15px;
+            border-radius: 20px;
+            margin-bottom: 1rem;
+        }
+
+        .hero .status .dot {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            background-color: #28a745;
+            border-radius: 50%;
+            margin-right: 8px;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(40, 167, 69, 0.7);
+            }
+
+            70% {
+                box-shadow: 0 0 0 10px rgba(40, 167, 69, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(40, 167, 69, 0);
+            }
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 900;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+            max-width: 600px;
+        }
+
+        .hero .stars {
+            color: #ffc107;
+            font-size: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .btn-cta {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 8px;
+            font-size: 1.2rem;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-cta:hover {
+            transform: translateY(-3px);
+            background-color: #e68619;
+        }
+
+        /* --- Deals Section --- */
+        .deals-banner {
+            background-image: linear-gradient(to right, rgba(13, 61, 107, 0.8), rgba(13, 61, 107, 0.6)), url(https://images.unsplash.com/photo-1570715729117-661427b3d36e?q=80&w=1974&auto=format&fit=crop);
+            background-size: cover;
+            background-position: center;
+            padding: 4rem 0;
+            text-align: center;
+            color: var(--text-light);
+        }
+
+        .deals-banner h2 {
+            font-size: 4rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.4);
+        }
+
+        .deals-banner span {
+            background-color: var(--primary-color);
+            padding: 0 15px;
+            border-radius: 5px;
+        }
+
+        /* --- Content Sections --- */
+        .content-section {
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        .content-section.bg-light {
+            background-color: #f8f9fa;
+        }
+
+        .section-header {
+            margin-bottom: 3rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 0.5rem;
+            color: var(--secondary-color);
+        }
+
+        .section-header p {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-card {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            text-align: left;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+        }
+
+        .feature-card .icon {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-right: 1rem;
+        }
+
+        .feature-card-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .feature-card h3 {
+            font-size: 1.3rem;
+            color: var(--secondary-color);
+        }
+
+        /* --- How It Works --- */
+        #how-it-works .btn-cta {
+            margin-top: 1.5rem;
+        }
+
+        /* --- Articles Section --- */
+        .articles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            text-align: left;
+        }
+
+        .article-link {
+            display: block;
+            background-color: var(--secondary-color);
+            color: var(--text-light);
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+            cursor: pointer;
+        }
+
+        .article-link:hover {
+            background-color: #0b3157;
+        }
+
+        .article-link h4 {
+            margin-bottom: 0.5rem;
+        }
+
+        .article-link p {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: #222;
+            color: #aaa;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        footer .container {
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            margin-bottom: 1rem;
+        }
+
+        footer .footer-links a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 10px;
+            transition: color 0.3s ease;
+        }
+
+        footer .footer-links a:hover {
+            color: var(--primary-color);
+        }
+
+
+        /* --- Modal Styles --- */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0, 0, 0, 0.6);
+        }
+
+        .modal-content {
+            background-color: #fefefe;
+            margin: 5% auto;
+            padding: 30px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 800px;
+            position: relative;
+            animation: slide-down 0.5s ease-out;
+        }
+
+        @keyframes slide-down {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .close-btn {
+            color: #aaa;
+            position: absolute;
+            top: 15px;
+            right: 25px;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .modal-content h2 {
+            color: var(--secondary-color);
+            margin-bottom: 1.5rem;
+        }
+
+        .modal-content p,
+        .modal-content li {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .modal-content ul {
+            padding-left: 20px;
+        }
+
+        /* --- Responsive --- */
+        @media(max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .deals-banner h2 {
+                font-size: 3rem;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="hero">
+        <img src="/images/agent.png"
+            alt="Customer Service Agent" class="agent-image">
+        <div class="status"><span class="dot"></span>AGENTS AVAILABLE NOW</div>
+        <h1>DELTA Flight Reservation Desk</h1>
+        <p>Exclusive phone only deals – Call now & save big on your next trip.<br>Get affordable DELTA Flight Deals.
+        </p>
+        <a href="tel:8448332134" class="btn-cta"><i class="fas fa-phone"></i> Call Now: (844) 833-2572</a>
+        <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+        </div>
+    </header>
+
+    <main>
+        <section class="deals-banner">
+            <h2>Flight <span>Deals</span></h2>
+        </section>
+
+        <section id="why-us" class="content-section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Why Choose Us?</h2>
+                    <p>Looking for an easy and reliable way to book your next DELTA flight? Our expert travel
+                        specialists are here to help you secure the best deals and ensure a smooth booking experience.
+                    </p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-card-header">
+                            <i class="fas fa-user-tie icon"></i>
+                            <h3>Super Personalized Assistance</h3>
+                        </div>
+                        <p>Speak directly with experienced travel agents who understand your needs and find the perfect
+                            flight for you.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card-header">
+                            <i class="fas fa-tags icon"></i>
+                            <h3>Exclusive Phone Call Deals</h3>
+                        </div>
+                        <p>Access special rates and unpublished fares that are not always available online, saving you
+                            money on your trip.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card-header">
+                            <i class="fas fa-plane-departure icon"></i>
+                            <h3>Hassle-Free Fast Booking</h3>
+                        </div>
+                        <p>Let us handle everything for a stress-free experience. We manage the details so you can focus
+                            on your journey.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="how-it-works" class="content-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>How Does It Work?</h2>
+                    <p>Simply call our toll-free number and a dedicated travel agent will assist you with the best
+                        available DELTA Airlines flight options. It's that simple!</p>
+                </div>
+                <a href="tel:8448332134" class="btn-cta"><i class="fas fa-phone-volume"></i> Call: (844) 833-2572</a>
+            </div>
+        </section>
+
+        <section id="articles" class="content-section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Travel Tips & Insights</h2>
+                    <p>Explore our collection of articles to help you plan the perfect trip.</p>
+                </div>
+                <div class="articles-grid">
+                    <a class="article-link" onclick="openModal('article1')">
+                        <h4>Top 10 Tips for Finding Cheap Flights</h4>
+                        <p>Unlock secrets to securing the best deals on airfare...</p>
+                    </a>
+                    <a class="article-link" onclick="openModal('article2')">
+                        <h4>A Complete Guide to Baggage Policies</h4>
+                        <p>Navigate carry-on and checked luggage rules with ease...</p>
+                    </a>
+                    <a class="article-link" onclick="openModal('article3')">
+                        <h4>How to Maximize Your Reward Points</h4>
+                        <p>Turn your travel into more travel with loyalty programs...</p>
+                    </a>
+                    <a class="article-link" onclick="openModal('article4')">
+                        <h4>Hidden Gems to Visit This Year</h4>
+                        <p>Discover unique destinations off the beaten path...</p>
+                    </a>
+                    <a class="article-link" onclick="openModal('article5')">
+                        <h4>Family Travel: A Survival Guide</h4>
+                        <p>Tips and tricks for a stress-free trip with the kids...</p>
+                    </a>
+                    <a class="article-link" onclick="openModal('article6')">
+                        <h4>Business Travel Tips for Productivity</h4>
+                        <p>Stay efficient and comfortable on your next work trip...</p>
+                    </a>
+                    <a class="article-link" onclick="openModal('article7')">
+                        <h4>Best National Parks to Fly To</h4>
+                        <p>Combine air travel and nature for an epic adventure...</p>
+                    </a>
+                    <a class="article-link" onclick="openModal('article8')">
+                        <h4>Comparing Airline Fare Tiers</h4>
+                        <p>Understand what you get with Economy vs. Business...</p>
+                    </a>
+                    <a class="article-link" onclick="openModal('article9')">
+                        <h4>Scoring Last-Minute Flight Deals</h4>
+                        <p>Your guide to spontaneous and affordable getaways...</p>
+                    </a>
+                    <a class="article-link" onclick="openModal('article10')">
+                        <h4>Making the Most of Airport Layovers</h4>
+                        <p>Turn waiting time into a mini-adventure...</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>We are an independent travel booking service and are not directly affiliated with DELTA. Prices and
+                availability are subject to change. All bookings are subject to the terms of the respective airline and
+                our service.</p>
+            <div class="footer-links">
+                <a href="#" onclick="openModal('privacyPolicy'); return false;">Privacy Policy</a> |
+                <a href="#" onclick="openModal('terms'); return false;">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="modalContainer">
+        <div id="privacyPolicy" class="modal">
+            <div class="modal-content">
+                <span class="close-btn" onclick="closeModal('privacyPolicy')">&times;</span>
+                <h2>Privacy Policy</h2>
+                <p>Your privacy is important to us. This Privacy Policy explains how we collect, use, disclose, and
+                    safeguard your information when you use our flight booking services...</p>
+                <p><strong>Information We Collect:</strong> We may collect personal information such as your name,
+                    contact information (email address, phone number), billing information, and travel preferences. This
+                    information is collected when you voluntarily provide it to us during the booking process.</p>
+                <p><strong>How We Use Your Information:</strong> We use the information we collect to: process your
+                    flight reservations, communicate with you about your booking, provide customer support, send you
+                    promotional offers (with your consent), and improve our services.</p>
+                <p><strong>Information Sharing:</strong> We do not sell your personal information. We may share your
+                    information with third parties necessary to complete your travel booking, such as airlines, global
+                    distribution systems (GDS), and other travel partners...</p>
+            </div>
+        </div>
+
+        <div id="terms" class="modal">
+            <div class="modal-content">
+                <span class="close-btn" onclick="closeModal('terms')">&times;</span>
+                <h2>Terms & Conditions</h2>
+                <p>By using our services, you agree to be bound by these Terms and Conditions. Please read them
+                    carefully.</p>
+                <p><strong>1. Our Service:</strong> We are an independent travel agency providing flight booking
+                    services. We act as an intermediary between you and the airline. We are not directly affiliated with
+                    DELTA Airlines or any other airline carrier.</p>
+                <p><strong>2. Bookings & Payments:</strong> All bookings are subject to availability and confirmation.
+                    Prices are not guaranteed until the booking is paid in full and ticketed. All payments are processed
+                    securely. Any changes or cancellations may be subject to airline fees and our service fees.</p>
+                <p><strong>3. Disclaimer of Liability:</strong> We are not liable for any issues arising from the
+                    airline's services, including but not limited to flight delays, cancellations, or baggage issues.
+                    Our liability is limited to the amount of the service fee paid to us...</p>
+            </div>
+        </div>
+
+        <div id="article1" class="modal">
+            <div class="modal-content"><span class="close-btn" onclick="closeModal('article1')">&times;</span>
+                <h2>Top 10 Tips for Finding Cheap Flights</h2>
+                <p>Content for article 1...</p>
+            </div>
+        </div>
+        <div id="article2" class="modal">
+            <div class="modal-content"><span class="close-btn" onclick="closeModal('article2')">&times;</span>
+                <h2>A Complete Guide to Baggage Policies</h2>
+                <p>Content for article 2...</p>
+            </div>
+        </div>
+        <div id="article3" class="modal">
+            <div class="modal-content"><span class="close-btn" onclick="closeModal('article3')">&times;</span>
+                <h2>How to Maximize Your Reward Points</h2>
+                <p>Content for article 3...</p>
+            </div>
+        </div>
+        <div id="article4" class="modal">
+            <div class="modal-content"><span class="close-btn" onclick="closeModal('article4')">&times;</span>
+                <h2>Hidden Gems to Visit This Year</h2>
+                <p>Content for article 4...</p>
+            </div>
+        </div>
+        <div id="article5" class="modal">
+            <div class="modal-content"><span class="close-btn" onclick="closeModal('article5')">&times;</span>
+                <h2>Family Travel: A Survival Guide</h2>
+                <p>Content for article 5...</p>
+            </div>
+        </div>
+        <div id="article6" class="modal">
+            <div class="modal-content"><span class="close-btn" onclick="closeModal('article6')">&times;</span>
+                <h2>Business Travel Tips for Productivity</h2>
+                <p>Content for article 6...</p>
+            </div>
+        </div>
+        <div id="article7" class="modal">
+            <div class="modal-content"><span class="close-btn" onclick="closeModal('article7')">&times;</span>
+                <h2>Best National Parks to Fly To</h2>
+                <p>Content for article 7...</p>
+            </div>
+        </div>
+        <div id="article8" class="modal">
+            <div class="modal-content"><span class="close-btn" onclick="closeModal('article8')">&times;</span>
+                <h2>Comparing Airline Fare Tiers</h2>
+                <p>Content for article 8...</p>
+            </div>
+        </div>
+        <div id="article9" class="modal">
+            <div class="modal-content"><span class="close-btn" onclick="closeModal('article9')">&times;</span>
+                <h2>Scoring Last-Minute Flight Deals</h2>
+                <p>Content for article 9...</p>
+            </div>
+        </div>
+        <div id="article10" class="modal">
+            <div class="modal-content"><span class="close-btn" onclick="closeModal('article10')">&times;</span>
+                <h2>Making the Most of Airport Layovers</h2>
+                <p>Content for article 10...</p>
+            </div>
+        </div>
+
+    </div>
+
+
+    <script>
+        function openModal(modalId) {
+            document.getElementById(modalId).style.display = 'block';
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).style.display = 'none';
+        }
+
+        // Close modal if user clicks outside of it
+        window.onclick = function (event) {
+            const modals = document.getElementsByClassName('modal');
+            for (let i = 0; i < modals.length; i++) {
+                if (event.target == modals[i]) {
+                    modals[i].style.display = "none";
+                }
+            }
+        }
+    </script>
+</body>
+
+</html>
